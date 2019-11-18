@@ -8,6 +8,10 @@
 
 <h3>● Modelo de Domínio</h3>
 
+<img src="https://github.com/RodrigoEstevan/Sistema-de-Judocas/blob/master/documentos/DiagramasJude/Diagrama%20de%20Dom%EDnio.png">
+
+<p></p>
+
 <!-- uma estrutura de repositório coerente
 controle de issues
 teste de unidade com JUnit (ou um xUnit de sua preferência) -->
