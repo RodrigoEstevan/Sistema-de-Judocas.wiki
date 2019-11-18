@@ -18,5 +18,17 @@ teste de unidade com JUnit (ou um xUnit de sua preferência) -->
 
 <h3>● Especificação de Teste de Sistema</h3>
 
+<h4>Caso de Uso - E2 - Buscar Aluno</h4>
+
+<p>● Fluxo de Eventos, 3.O Secretário fornece ao sistema os dados que ele já sabe sobre o aluno;</p>
+<p>O dados para a pesquisa do alunos não possuem campos definidos como; nome, número de filiação ou RG, sendo assim quais informações são necessárias para encontrar um aluno?</p>
+
+<h4>Caso de Uso - E3 - Atualizar Aluno</h4>
+
+<p>● Fluxo Alternativo;</p>
+<p>Entre os fluxos "3.a.6" e "6.a" deveria existir o fluxo retornando ao passo 1, pois após identificar o aluno o secretário deve voltar a tela de Atualizar Aluno para dar continuidade no processo.</p>
+
+
+
 <!-- pelo menos, teste de casos de uso
 tudo em wiki -->
