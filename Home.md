@@ -8,7 +8,7 @@
 
 <h3>● Modelo de Domínio</h3>
 
-<img src="https://github.com/RodrigoEstevan/Sistema-de-Judocas/blob/master/documentos/DiagramasJude/Diagrama%20de%20Dom%EDnio.png">
+<img src="https://github.com/RodrigoEstevan/Sistema-de-Judocas/blob/master/documentos/DiagramasJude/diagrama%20dominio.png?raw=true">
 
 <p></p>
 
