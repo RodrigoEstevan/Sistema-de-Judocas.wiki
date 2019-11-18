@@ -1,4 +1,4 @@
-<h3>● Modelo de Casos de Uso & Especificação</h3>
+<h3>Modelo de Casos de Uso & Especificação</h3>
 
 <img src="https://github.com/RodrigoEstevan/Sistema-de-Judocas/blob/master/documentos/Diagrama%20de%20Casos%20de%20Uso.PNG?raw=true">
 <br><br>
@@ -6,7 +6,7 @@
 
 <p><b>[Interações entre professor, aluno e secretário]</b> - No diagrama não existe uma interação onde os atores professor e aluno informam dados ao secretário.</p>
 
-<h3>● Modelo de Domínio</h3>
+<h3>Modelo de Domínio</h3>
 
 <img src="https://github.com/RodrigoEstevan/Sistema-de-Judocas/blob/master/documentos/DiagramasJude/diagrama%20dominio.png?raw=true">
 <br><br>
@@ -16,7 +16,7 @@
 controle de issues
 teste de unidade com JUnit (ou um xUnit de sua preferência) -->
 
-<h3>● Especificação de Teste de Sistema</h3>
+<h3>Especificação de Teste de Sistema</h3>
 
 <h4>Caso de Uso - E2 - Buscar Aluno</h4>
 
