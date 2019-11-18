@@ -28,7 +28,7 @@ teste de unidade com JUnit (ou um xUnit de sua preferência) -->
 <p>● Fluxo Alternativo;</p>
 <p>Entre os fluxos "3.a.6" e "6.a" deveria existir o fluxo retornando ao passo 1, pois após identificar o aluno o secretário deve voltar a tela de Atualizar Aluno para dar continuidade no processo.</p>
 
-<p>Caso de Uso - E4 - Adicionar Professor</p>
+<h4>Caso de Uso - E4 - Adicionar Professor</h4>
 
 <p>● Fluxo de Eventos;</p>
 <p>Não existe um evento em que o professor fornece os dados para que o secretário realize o cadastros.</p>
