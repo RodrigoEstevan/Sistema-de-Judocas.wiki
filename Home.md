@@ -43,5 +43,15 @@ teste de unidade com JUnit (ou um xUnit de sua preferência) -->
 <p>● Fluxo Alternativo;</p>
 <p>Entre os fluxos "3.a.6" e "6.a" deveria existir o fluxo retornando ao passo 1, pois após identificar o professor o secretário deve voltar a tela de Atualizar Professor para dar continuidade no processo.</p>
 
+<h4>Caso de Uso - E8 - Buscar Entidade</h4>
+
+<p>● Fluxo de Eventos, 3.O Secretário fornece ao sistema os dados que ele já sabe sobre a Entidade;</p>
+<p>O dados para a pesquisa das entidades não possuem campos definidos como; nome, número de cadastro, sendo assim quais informações são necessárias para encontrar uma entidade?</p>
+
+<h4>Caso de Uso - E9 - Atualizar Entidade</h4>
+
+<p>● Fluxo Alternativo;</p>
+<p>Entre os fluxos "3.a.6" e "6.a" deveria existir o fluxo retornando ao passo 1, pois após identificar a entidade o secretário deve voltar a tela de Atualizar Entidade para dar continuidade no processo.</p>
+
 <!-- pelo menos, teste de casos de uso
 tudo em wiki -->
