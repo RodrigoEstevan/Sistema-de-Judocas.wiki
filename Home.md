@@ -10,7 +10,7 @@
 
 <img src="https://github.com/RodrigoEstevan/Sistema-de-Judocas/blob/master/documentos/DiagramasJude/diagrama%20dominio.png?raw=true">
 
-<p></p>
+<p>A classe "Cor faixa" deveria ser um atributo da classe "Faixa" e não uma agregação. E a classe "RG" também deveria ser um atributo da classe filiado. O mesmo vale para a classe endereço.</p>
 
 <!-- uma estrutura de repositório coerente
 controle de issues
